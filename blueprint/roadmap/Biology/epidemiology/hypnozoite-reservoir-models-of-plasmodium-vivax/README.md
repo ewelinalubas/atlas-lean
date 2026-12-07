@@ -4,3 +4,19 @@
 
 - [Generating function of hypnozoite burden and multiplicity of infection](generating-function-of-hypnozoite-burden-and-multiplicity-of-infection.md)
 - [Threshold dynamics of the hypnozoite superinfection model](threshold-dynamics-of-the-hypnozoite-superinfection-model.md)
+
+- [Batch Law](batch-law.md)
+
+- [Bite Blood Prob](bite-blood-prob.md)
+
+- [Bite PGF](bite-pgf.md)
+
+- [Blood Infection Prob](blood-infection-prob.md)
+
+- [Dormant Prob](dormant-prob.md)
+
+- [Forward RHS](forward-rhs.md)
+
+- [Joint PGF](joint-pgf.md)
+
+- [Relapse Prob](relapse-prob.md)
