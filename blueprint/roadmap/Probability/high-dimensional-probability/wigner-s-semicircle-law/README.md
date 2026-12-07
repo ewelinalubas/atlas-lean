@@ -34,6 +34,9 @@ concentration then upgrades convergence in expectation to almost sure convergenc
 - [The symmetric matrix of an array is Hermitian](symmetric-matrix-is-hermitian.md)
 - [Concentration of linear spectral statistics](concentration-trace-lipschitz.md)
 - [Stieltjes transform, Marchenko–Pastur, circular law, and Dyson Brownian motion](spectral-laws-and-dyson-bm/README.md)
+- [Local semicircle laws and eigenvalue rigidity](local-laws-and-rigidity/README.md)
+- [Bulk and edge universality via Dyson Brownian motion](dyson-bm-bulk-and-edge-universality/README.md)
+- [Eigenvector statistics and quantum unique ergodicity](eigenvector-statistics-and-que/README.md)
 
 ## Related topics
 
