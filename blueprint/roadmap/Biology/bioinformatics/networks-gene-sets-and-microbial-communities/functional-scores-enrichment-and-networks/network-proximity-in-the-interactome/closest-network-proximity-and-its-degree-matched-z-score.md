@@ -16,10 +16,6 @@ A drug is called proximal to the module when $Z < -1.5$ and the empirical permut
 
 **Basic properties.** $\langle d_{CT}\rangle$ is symmetric in $C$ and $T$; it is $0$ if and only if $C = T$; and it is at most the diameter of $G$.
 
-## Remarks
-
-Each vertex contributes its distance to the nearest vertex of the other set, so $\langle d_{CT}\rangle = 0$ forces every element of $C$ to lie in $T$ and conversely. Raw proximity is confounded by degree, because hubs are close to everything; matching degrees in the null removes this bias, which is why the z-score rather than $\langle d_{CT}\rangle$ is thresholded. The source applies this to 119 pooled coronavirus host proteins and over 2000 drugs, finding 135 proximal drugs.
-
 ## Sources
 
 - Y. Zhou, Y. Hou, J. Shen, Y. Huang, W. Martin and F. Cheng, *Network-based drug repurposing for novel coronavirus 2019-nCoV/SARS-CoV-2*, Cell Discov. 6 (2020), 14. <https://doi.org/10.1038/s41421-020-0153-3> (PMCID: PMC7073332). Methods, "Network proximity measure", Eqs. (1)–(2).

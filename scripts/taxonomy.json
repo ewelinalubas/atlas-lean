@@ -25582,6 +25582,7 @@
   "WantedExt/Biology/CladeSizeMetaconceptWanted": {"to": "Biology/phylogenetics/tree-shape-and-balance", "title": "Tree balance metaconcepts"},
   "WantedExt/Biology/CloneFitnessWanted": {"to": "Biology/cancer-genomics", "title": "Minimum uncovering branching"},
   "WantedExt/Biology/ClosedLoopRespiratoryModelWanted": {"to": "Biology/physiology/respiration", "title": "Mathematical models of respiratory physiology"},
+  "WantedExt/Biology/ClosestNetworkProximityWanted": {"to": "Biology/bioinformatics/networks-gene-sets-and-microbial-communities", "title": "Functional scores, enrichment and networks"},
   "WantedExt/Biology/CoarsenedSignalEquilibriumWanted": {"to": "Biology/epidemiology/treatment-resistance-and-immune-escape", "title": "Antibiotic treatment games with resistance depletion", "folder": "antibiotic-treatment-games-with-resistance-depletion"},
   "WantedExt/Biology/CoevolvingRockPaperScissorsWanted": {"to": "Biology/population-dynamics", "title": "Chemostat"},
   "WantedExt/Biology/CoinfectionAggregationWanted": {"to": "Biology/epidemiology/multi-strain-models", "title": "Slow–fast coinfection by opportunistic diseases"},

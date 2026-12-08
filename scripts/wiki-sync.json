@@ -189066,6 +189066,7 @@
 "WantedExt.Biology.ClosedLoopRespiratoryModelWanted.closedLoopRespiratoryField": "8c39034afdac5073",
 "WantedExt.Biology.ClosedLoopRespiratoryModelWanted.gateInfinity": "dcf948c5cde11a19",
 "WantedExt.Biology.ClosedLoopRespiratoryModelWanted.gateTime": "836b7bfb488d9b56",
+"WantedExt.Biology.ClosestNetworkProximityWanted.closestNetworkProximity": "4ba1b8c6674ac6d4",
 "WantedExt.Biology.CoarsenedSignalEquilibriumWanted.DichotomousGame": "83f31eb052a6fa5a",
 "WantedExt.Biology.CoarsenedSignalEquilibriumWanted.IsMarkovPerfect": "541c219ab7f1d591",
 "WantedExt.Biology.CoarsenedSignalEquilibriumWanted.TreatRule": "19114e046f360447",
