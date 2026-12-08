@@ -5,4 +5,6 @@ Semimartingales whose paths may jump, the stochastic integral of left limits of 
 - [Semimartingale](semimartingale.md)
 - [Stochastic integral against a semimartingale](stochastic-integral-against-a-semimartingale.md)
 - [Quadratic covariation of semimartingales](quadratic-covariation-of-semimartingales.md)
+- [Finite Variation Time Domain](finite-variation-time-domain.md)
+- [Finite Variation Stieltjes Measure](finite-variation-stieltjes-measure.md)
 - [Change of variables for functions of finite variation](change-of-variables-for-finite-variation-functions.md)
