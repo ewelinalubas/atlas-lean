@@ -6,3 +6,5 @@
 - [Suslin trees](suslin-trees/README.md)
 - [Existence of an Aronszajn tree](existence-of-an-aronszajn-tree.md)
 - [Branching Antichain](is-suslin-tree-at-of-splits.md)
+- [Nat Injection Prefix](nat-injection-prefix.md)
+- [Restrict](restrict.md)

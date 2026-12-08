@@ -46,3 +46,4 @@ Methods that read genealogies, population-size history, divergence times and ide
 - [Score Mass](score-mass.md)
 - [Observed](observed.md)
 - [Observed PMF](observed-pmf.md)
+- [First-order pairwise coalescence intensity under planar diffusion](planar-coalescence-intensity.md)

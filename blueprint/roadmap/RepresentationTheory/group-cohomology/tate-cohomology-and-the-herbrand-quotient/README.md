@@ -31,3 +31,5 @@
 - [Herbrand quotients agree across a map with finite kernel and cokernel](herbrand-quotient-finite-kernel-cokernel.md)
 - [Herbrand quotients of lattices in a real representation of a cyclic group](herbrand-quotient-of-lattices.md)
 - [Tate cohomology groups of a finite group](tate-cohomology.md)
+- [Coind Iso Neg](coind-iso-neg.md)
+- [Coind Iso Neg hom comp iso Group Homology hom](coind-iso-neg-hom-comp-iso-group-homolog.md)

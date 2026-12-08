@@ -12,3 +12,4 @@ A weak chimera is a dynamically invariant set of a symmetric oscillator network 
 - [Average Frequency](average-frequency.md)
 - [Is Invariant Probability On](is-invariant-probability-on.md)
 - [Is Unique Ergodic Invariant Probability On](is-unique-ergodic-invariant-probability.md)
+- [Weak Chimera](weak-chimera.md)
