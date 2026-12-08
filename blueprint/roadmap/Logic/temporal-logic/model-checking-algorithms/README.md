@@ -2,6 +2,13 @@
 
 - [Ample-set conditions for partial-order reduction](ample-set-conditions-for-partial-order-reduction.md)
 - [Fair CTL model checking](fair-ctl-model-checking.md)
+- [Formula Length](formula-length.md)
+- [Value](value.md)
+- [Operation](operation.md)
+- [Instruction](instruction.md)
+- [Evaluate](evaluate.md)
+- [Step](step.md)
+- [Initial](initial.md)
 - [CTL model checking in linear time](ctl-model-checking-in-linear-time.md)
 - [LTL without next is invariant under stuttering](ltl-without-next-is-invariant-under-stuttering.md)
 - [Symbolic CTL model checking with BDDs](symbolic-ctl-model-checking-with-bdds.md)
