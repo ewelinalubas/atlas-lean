@@ -34177,6 +34177,7 @@
 "Cslib.CodingTheory.ReedMuller.code": "6c9cd995724bcc7b",
 "Cslib.CodingTheory.ReedMuller.distance_bounds": "d0287d918df2ace6",
 "Cslib.CodingTheory.ReedMuller.mem_code_iff": "4963d126128228d6",
+"Cslib.CodingTheory.ReedMuller.self_correction_along_lines": "9a39448e6118de5b",
 "Cslib.CodingTheory.ReedSolomon.IOPP.IsFar": "c3e79b609ee49b45",
 "Cslib.CodingTheory.ReedSolomon.IOPP.OracleLocation": "54b7301cf252a956",
 "Cslib.CodingTheory.ReedSolomon.IOPP.OracleMemory": "e5465b331054413b",
