@@ -28176,6 +28176,7 @@
   "WantedExt/ComputerScience/NegacyclicExponentExtractionWanted": {"to": "ComputerScience/cryptography/signatures-and-protocols", "title": "Lattice-Based Folding Schemes"},
   "WantedExt/ComputerScience/NetworkModelWanted": {"to": "ComputerScience/computer-systems", "title": "Congestion control"},
   "WantedExt/ComputerScience/ObservationConsistencyUndecidableWanted": {"to": "ComputerScience/program-logics-and-verification", "title": "Testing and runtime verification"},
+  "WantedExt/ComputerScience/OddCycleTransversalCompressionWanted": {"to": "ComputerScience/dynamic-programming", "title": "Exact Exponential and FPT Algorithms"},
   "WantedExt/ComputerScience/OmnipredictorsWanted": {"to": "ComputerScience/machine-learning", "title": "Outcome Indistinguishability and Omniprediction"},
   "WantedExt/ComputerScience/OneInclusionGraphWanted": {"to": "ComputerScience/machine-learning/pac-learning", "title": "Sample complexity and combinatorial dimensions"},
   "WantedExt/ComputerScience/OneWayAndUnpredictabilityWanted": {"to": "ComputerScience/cryptography/public-key", "title": "ElGamal encryption"},
