@@ -9,6 +9,8 @@ Families of tree shape statistics of the form $\Phi^{Seq}_f(T)=\sum_i f(Seq(T)_i
 - [Affine balance value metaconcepts and the Colless index](bvm-affine-equivalent-to-colless.md)
 - [The maximally balanced tree minimizes convex balance value metaconcepts](bvm-maximally-balanced-minimizes-convex.md)
 - [Minimum value of convex balance value metaconcepts](bvm-minimum-value-convex.md)
+- [Caterpillar](caterpillar.md)
+- [Caterpillar Root](caterpillar-root.md)
 - [Rooted Tree](rooted-tree.md)
 - [Clade Size](clade-size.md)
 - [Tree Shape](tree-shape.md)
