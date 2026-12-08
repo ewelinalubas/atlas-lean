@@ -2531,6 +2531,7 @@
   "WantedExt/Physics/MinkowskiConformalCompactificationWanted": {"to": "Physics/relativity-and-mathematical-physics", "title": "Conformal compactification of Minkowski space"},
   "WantedExt/Physics/NegativeKillingEnergyWanted": {"to": "Physics/physical-cosmology", "title": "Rotating black holes"},
   "WantedExt/Physics/PlanarAndersonOperatorWanted": {"to": "Physics/quantum-mechanics", "title": "Planar Anderson operator"},
+  "WantedExt/Physics/PoyntingTheoremWanted": {"to": "Physics/fields-electromagnetism", "title": "Electrodynamics"},
   "WantedExt/Physics/QuarkColorQuadraticCasimirWanted": {"to": "Physics/quantum-field-theory", "title": "Partons and quantum chromodynamics"},
   "WantedExt/Physics/RadialConductionResistanceWanted": {"to": "Physics/thermodynamics-and-heat-transfer", "title": "Cylindrical insulation"},
   "WantedExt/Physics/ReducedMassIsotopeShiftWanted": {"to": "Physics/quantities-and-measurement", "title": "Spectral and diffraction observables"},
