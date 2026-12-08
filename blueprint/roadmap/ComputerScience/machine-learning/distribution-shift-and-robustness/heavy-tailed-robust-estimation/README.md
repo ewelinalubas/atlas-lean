@@ -2,6 +2,10 @@
 
 Sub-Gaussian mean and covariance estimation under minimal moment assumptions: failure of the empirical mean under finite variance alone (Catoni's lower bound), Catoni's $M$-estimator, univariate median-of-means and Cauchy stability without finite variance, trimmed means, Minsker's geometric median-of-means, Lugosi–Mendelson multivariate median-of-means tournaments, minimax lower bounds, Hopkins' sum-of-squares SDP estimator, Cherapanamjeri–Flammarion–Bartlett SDP descent, and Mendelson–Zhivotovskiy robust covariance estimation.
 
+- [Second Moment Class](second-moment-class.md)
+- [Mean Vector](mean-vector.md)
+- [Covariance Matrix](covariance-matrix.md)
+- [Spectral Norm](spectral-norm.md)
 - [Sub-Gaussian mean estimation criterion](sub-gaussian-mean-estimation-criterion.md)
 - [Failure of the empirical mean under finite variance](empirical-mean-heavy-tailed-lower-bound.md)
 - [Catoni's influence function and M-estimator](catoni-influence-function-and-m-estimator.md)
