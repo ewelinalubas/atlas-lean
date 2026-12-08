@@ -2530,6 +2530,7 @@
   "WantedExt/TheoryOfComputation/EqualityCommunicationMatrixWanted": {"to": "TheoryOfComputation/communication-complexity", "title": "Equality Lower Bounds and Randomized Separation"},
   "WantedExt/TheoryOfComputation/EqualityDiagonalFoolingSetWanted": {"to": "TheoryOfComputation/communication-complexity", "title": "Equality Lower Bounds and Randomized Separation"},
   "WantedExt/TheoryOfComputation/ExactBooleanLearningWanted": {"to": "TheoryOfComputation/circuit-complexity", "title": "Learning under the uniform distribution"},
+  "WantedExt/TheoryOfComputation/ExponentOfPeriodicityWanted": {"to": "TheoryOfComputation/decision-procedures", "title": "Word equation algorithms"},
   "WantedExt/TheoryOfComputation/ExtendedSwitchingLemmaWanted": {"to": "TheoryOfComputation/circuit-complexity", "title": "Lower bounds for AC0 circuits"},
   "WantedExt/TheoryOfComputation/FOLCutEliminationWanted": {"to": "Logic/proof-theory", "title": "Cut elimination for the classical sequent calculus"},
   "WantedExt/TheoryOfComputation/FriedbergMuchnik": {"to": "TheoryOfComputation/degrees-and-hierarchies", "title": "Friedberg–Muchnik theorem"},
