@@ -13,6 +13,7 @@ Product growth, quasirandomness, and subvariety non-concentration in finite simp
 - [Larsen–Pink dimensional non-concentration inequality for symmetric subsets](larsen-pink-dimensional-inequality.md)
 - [Pyber–Szabó and Breuillard–Green–Tao product theorem for finite simple groups of Lie type](pyber-szabo-bgt-lie-type-product-theorem.md)
 - [Polylogarithmic diameter bound for finite simple groups of Lie type of bounded rank](lie-type-bounded-rank-babai-diameter.md)
+- [Is Quasirandom](is-quasirandom.md)
 
 ## Related topics
 
