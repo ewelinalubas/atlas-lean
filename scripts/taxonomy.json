@@ -28853,6 +28853,7 @@
   "WantedExt/Physics/GrayAtmosphereEddingtonWanted": {"to": "Physics/astrophysics", "title": "Radiation and observation"},
   "WantedExt/Physics/GriffithEnergyBalanceWanted": {"to": "Physics/elasticity-and-structures", "title": "Isotropic elastic energy"},
   "WantedExt/Physics/GrossNetElectricityGenerationWanted": {"to": "Physics/thermodynamics-and-heat-transfer", "title": "Civilian power-plant accounting", "folder": "power-plant-accounting"},
+  "WantedExt/Physics/GyromagneticRatioWanted": {"to": "Physics/classical-mechanics/rigid-bodies-and-mechanisms", "title": "Gyromagnetic ratio and magnetization-induced rotation"},
   "WantedExt/Physics/HahnSpinEchoWanted": {"to": "Physics/quantities-and-measurement", "title": "Spectral and diffraction observables"},
   "WantedExt/Physics/HelicalMotionWanted": {"to": "Physics/fields-electromagnetism", "title": "Charged particle motion"},
   "WantedExt/Physics/HomologyMassLuminosityWanted": {"to": "Physics/astrophysics", "title": "Stellar energy transport"},
