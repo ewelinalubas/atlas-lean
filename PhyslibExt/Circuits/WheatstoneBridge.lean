@@ -18,7 +18,7 @@ import Mathlib.Tactic.Ring
 
 An unloaded Wheatstone bridge compares the midpoints of two voltage dividers
 driven by one ideal DC source. The main result,
-`WantedExt.Physics.wheatstoneBridge_outputVoltage`, says that with positive
+`PhyslibExt.Physics.wheatstoneBridge_outputVoltage`, says that with positive
 ohmic arms `A`, `B`, `C`, `D` and a source of arbitrary real voltage `E`, the
 two leg currents are `E / (A + B)` and `E / (C + D)`, the midpoint potentials
 are the drops `E * B / (A + B)` and `E * D / (C + D)` across the bottom arms,
@@ -28,9 +28,9 @@ the reading, and four equal arms give midpoint potentials `E / 2` with zero
 output.
 
 The proof computes the tail-positive incidence entries of the five-branch
-network (`WantedExt.Physics.physEntry`), reads off the five branch voltages
-(`WantedExt.Physics.branchVolt`) and the midpoint current balances
-(`WantedExt.Physics.midBalance`), then combines them with the resistor and
+network (`physEntry`), reads off the five branch voltages
+(`branchVolt`) and the midpoint current balances
+(`midBalance`), then combines them with the resistor and
 source laws and the grounded bottom rail: each leg sums to the source voltage,
 division by the nonzero leg resistance gives the leg current, and the output
 formula, its antisymmetry and the equal-arms case follow by field
@@ -38,7 +38,7 @@ simplifications.
 
 ## Main results
 
-- `WantedExt.Physics.wheatstoneBridge_outputVoltage`: leg currents, midpoint
+- `PhyslibExt.Physics.wheatstoneBridge_outputVoltage`: leg currents, midpoint
   potentials, the oriented output voltage and the equal-arms case of the
   unloaded bridge.
 
