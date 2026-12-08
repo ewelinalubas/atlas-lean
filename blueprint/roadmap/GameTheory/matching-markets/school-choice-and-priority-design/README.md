@@ -8,6 +8,14 @@ School choice and college admissions in which schools rank students by prioritie
 - [Justified envy in priority-based matching](justified-envy-in-priority-based-matching/README.md)
 - [Multidimensional affirmative action privileges](multidimensional-affirmative-action-privileges/README.md)
 - [Branching with price-responsive priorities](branching-with-price-responsive-priorities/README.md)
+- [Weak Pref](weak-pref.md)
+- [Pareto Dominates](pareto-dominates.md)
+- [Is Pareto Efficient](is-pareto-efficient.md)
+- [Blocks](blocks.md)
+- [Is Blocked By Agent](is-blocked-by-agent.md)
+- [Priority Mechanism](priority-mechanism.md)
+- [Is Pareto Efficient Mechanism](is-pareto-efficient-mechanism.md)
+- [Is Strategy Proof](is-strategy-proof.md)
 
 ## Related topics
 
