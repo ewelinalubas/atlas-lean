@@ -1,22 +1,28 @@
 # An agent with psychological preferences
 
-The state space $\Theta$ and the action space $A$ are nonempty compact metrizable spaces, and $\Delta \Theta$, the space of Borel probability measures on $\Theta$ with the weak* topology, is again compact and metrizable. The agent has a prior $\mu \in \Delta \Theta$ of full support and a measurable utility $u : A \times \Theta \times \Delta \Theta \to \mathbb{R}$ over outcomes $(a, \theta, \nu)$, where $\nu$ is his posterior belief when he acts; write $u(a, \nu) = \int_\Theta u(a, \theta, \nu)\, d\nu(\theta)$. Assume either that $u : A \times \Delta \Theta \to \mathbb{R}$ is continuous, or that it is upper semicontinuous and $\Theta$ is finite. The agent's *indirect utility* is $U(\nu) = \max_{a \in A} u(a, \nu)$.
+The state space $\Theta$ and the action space $A$ are nonempty compact metrizable spaces, and $\Delta \Theta$, the space of Borel probability measures on $\Theta$ with the weak* topology, is again compact and metrizable. The agent has a prior $\mu \in \Delta \Theta$ of full support and a measurable utility $u : A \times \Theta \times \Delta \Theta \to \mathbb{R}$ over outcomes $(a, \theta, \nu)$, where $\nu$ is his posterior belief when he acts; write $u(a, \nu) = \int_\Theta u(a, \theta, \nu)\, d\nu(\theta)$. Each outcome section $\theta \mapsto u(a,\theta,\nu)$ is explicitly assumed to be $\nu$-integrable. Assume either that $u : A \times \Delta \Theta \to \mathbb{R}$ is continuous, or that it is upper semicontinuous and $\Theta$ is finite. The agent's _indirect utility_ is $U(\nu) = \max_{a \in A} u(a, \nu)$, with the maximum attained.
 
-An *information policy* is an element of
+An _information policy_ is an element of
 
 $$
 \mathcal R(\mu) = \Big\{ p \in \Delta \Delta \Theta : \int_{\Delta \Theta} \nu(\hat\Theta)\, dp(\nu) = \mu(\hat\Theta) \text{ for every Borel } \hat\Theta \subseteq \Theta \Big\},
 $$
 
-the distributions of posterior beliefs whose mean is the prior. For $p, q \in \mathcal R(\mu)$, $p$ is *more informative* than $q$, written $p \succeq_B q$, if $p$ is a mean-preserving spread of $q$: there is a measurable $r : \operatorname{supp}(q) \to \Delta \Delta \Theta$ with $r(\cdot \mid t) \in \mathcal R(t)$ for every $t \in \operatorname{supp}(q)$ and $p(S) = \int r(S \mid t)\, dq(t)$ for every Borel $S \subseteq \Delta \Theta$.
+the distributions of posterior beliefs whose mean is the prior. For $p, q \in \mathcal R(\mu)$, $p$ is _more informative_ than $q$, written $p \succeq_B q$, if $p$ is a mean-preserving spread of $q$: there is a measurable $r : \operatorname{supp}(q) \to \Delta \Delta \Theta$ with $r(\cdot \mid t) \in \mathcal R(t)$ for every $t \in \operatorname{supp}(q)$ and $p(S) = \int r(S \mid t)\, dq(t)$ for every Borel $S \subseteq \Delta \Theta$. The support integral is represented by a Borel probability measure $q_{\mathrm{supp}}$ on $\operatorname{supp}(q)$ whose pushforward under the inclusion $\iota : \operatorname{supp}(q) \to \Delta\Theta$ equals $q$; thus the mixture identity is $p(S) = \int_{\operatorname{supp}(q)} r(S \mid t)\, dq_{\mathrm{supp}}(t)$.
 
-The agent is *psychologically information-loving* (respectively *-averse*, *-neutral*) if $\int u(a, \cdot)\, dp \ge \int u(a, \cdot)\, dq$ (respectively $\le$, $=$) for every $a \in A$ and all $p, q \in \mathcal R(\mu)$ with $p \succeq_B q$, and *behaviorally information-loving* (respectively *-averse*, *-neutral*) if the same holds with $U$ in place of $u(a, \cdot)$. A policy $p \in \mathcal R(\mu)$ is *optimal* if $\int U\, dp \ge \int U\, dq$ for every $q \in \mathcal R(\mu)$.
+All policy expectations below use the extended Lebesgue convention $\int f\,dp = \int f^+\,dp - \int f^-\,dp$ in the extended real numbers, where $f^+ = \max(f,0)$ and $f^- = \max(-f,0)$, allowing negative infinity for upper-bounded payoffs.
 
-## Depends on
+The agent is _psychologically information-loving_ (respectively _-averse_, _-neutral_) if $\int u(a, \cdot)\, dp \ge \int u(a, \cdot)\, dq$ (respectively $\le$, $=$) for every $a \in A$ and all $p, q \in \mathcal R(\mu)$ with $p \succeq_B q$, and _behaviorally information-loving_ (respectively _-averse_, _-neutral_) if the same holds with $U$ in place of $u(a, \cdot)$. A policy $p \in \mathcal R(\mu)$ is _optimal_ if $\int U\, dp \ge \int U\, dq$ for every $q \in \mathcal R(\mu)$.
+
+An agent with psychological preferences denotes the class of all such prior and utility data, bundled with the information-policy family, Blackwell relation, six attitude predicates, and optimality predicate, each fixed by its defining formula.
+
+## Expansion
+
+Statement prerequisites:
 
 None: the definition introduces every object it uses.
 
-## Proof depends on
+Proof prerequisites:
 
 None: a definition has no proof.
 
