@@ -10,20 +10,11 @@ The sum has only finitely many nonzero terms. If $T$ is not already a grid point
 
 $$\mathbb E[(Q_T^n)^2]\le48K^4.$$
 
-## Proof depends on
+## Expansion
+
+Proof prerequisites:
 
 - [Orthogonality of martingale increments](../../square-integrable-martingales/integral-sub-mul-eq-zero.md)
-
-## Proof outline
-
-Write $\Delta_j=M_{s_{j+1}}-M_{s_j}$ for the increments on the deterministic partition obtained by truncating the dyadic grid at $T$. Orthogonality gives $\mathbb E\sum_j\Delta_j^2=\mathbb E[(M_T-M_0)^2]\le4K^2$. The same calculation conditional on $\mathcal F_{s_{j+1}}$ gives
-
-$$
-\mathbb E\!\left[\sum_{k>j}\Delta_k^2\mid\mathcal F_{s_{j+1}}\right]
-=\mathbb E\!\left[(M_T-M_{s_{j+1}})^2\mid\mathcal F_{s_{j+1}}\right]\le4K^2.
-$$
-
-In the square of $\sum_j\Delta_j^2$, the diagonal terms satisfy $\Delta_j^4\le4K^2\Delta_j^2$. For the off-diagonal terms, take the conditional expectation above after factoring out $\Delta_j^2$. The total is bounded by $12K^2\mathbb E\sum_j\Delta_j^2\le48K^4$.
 
 ## Sources
 
