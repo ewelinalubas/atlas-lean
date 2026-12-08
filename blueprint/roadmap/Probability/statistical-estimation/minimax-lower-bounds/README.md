@@ -17,6 +17,8 @@ Lower bounds on the minimax risk $\inf_{\hat\theta} \sup_\theta \mathbb{E}_\thet
 - [Statistical Query Lower Bounds for Planted Problems](statistical-query-lower-bounds-for-planted-problems/README.md)
 
 - [Low-Degree Likelihood Ratio Method](low-degree-likelihood-ratio-method/README.md)
+- [Differentially private minimax theory](differentially-private-minimax-theory/README.md)
+- [Federated and multi-site statistical inference](federated-and-multi-site-inference/README.md)
 
 ## Related topics
 
