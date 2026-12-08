@@ -25853,6 +25853,7 @@
   "WantedExt/Biology/MINDyNeuralMassWanted": {"to": "Biology/mathematical-neuroscience", "title": "Mesoscale individualized neurodynamic models"},
   "WantedExt/Biology/MashMixturePriorWanted": {"to": "Biology/statistical-genetics", "title": "Bayesian fine-mapping and colocalization"},
   "WantedExt/Biology/MassActionUniquenessWanted": {"to": "Biology/systems-biology/identifiability-and-inference", "title": "Structural identifiability of reaction networks"},
+  "WantedExt/Biology/MassConservationFreeEnergyDissipationWanted": {"to": "Biology/pattern-formation", "title": "Chemotaxis, collective alignment and reaction-diffusion wavetrains"},
   "WantedExt/Biology/MatrixNormContainmentWanted": {"to": "Biology/epidemiology", "title": "Epidemics on networks"},
   "WantedExt/Biology/MaximalThresholdedKendallTauWanted": {"to": "Biology/bioinformatics/networks-gene-sets-and-microbial-communities", "title": "Statistical and combinatorial analysis of genomic data", "folder": "statistical-and-combinatorial-genomic-data-analysis"},
   "WantedExt/Biology/McKendrickMaturationWanted": {"to": "Biology/physiology/hematopoietic-and-cellular-homeostasis", "title": "Age-structured maturation and distributed delay"},
