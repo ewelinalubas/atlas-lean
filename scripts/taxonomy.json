@@ -2323,6 +2323,7 @@
   "WantedExt/GraphTheory/MulticolourRamseyRatioErdosProblem553Wanted": {"to": "GraphTheory/graph-ramsey-theory", "title": "Multicolour Ramsey numbers"},
   "WantedExt/GraphTheory/NearBipartiteIndependenceErdosProblem73Wanted": {"to": "GraphTheory/graph-coloring", "title": "Nearly bipartite graphs"},
   "WantedExt/GraphTheory/NearlyBipartiteInfiniteChromaticErdosProblem74Wanted": {"to": "GraphTheory/graph-coloring", "title": "Nearly bipartite graphs"},
+  "WantedExt/GraphTheory/NoncommutativeBalogSzemerediGowersWanted": {"to": "GraphTheory/algebraic-graph-theory", "title": "Bourgain–Gamburd spectral expansion in $\\mathrm{SL}_2(\\mathbb{F}_p)$"},
   "WantedExt/GraphTheory/NonnegativelyCurvedExpandersAMR39Problem0020Wanted": {"to": "GraphTheory/graph-families-and-operations", "title": "Expander graphs"},
   "WantedExt/GraphTheory/OffDiagonalRamseyLowerBoundErdosProblem986Wanted": {"to": "GraphTheory/graph-ramsey-theory", "title": "Off-diagonal Ramsey numbers"},
   "WantedExt/GraphTheory/OnlineRamseyExponentialLowerBoundAIMCombinatoricsProblem54Wanted": {"to": "GraphTheory/graph-ramsey-theory", "title": "Online Ramsey numbers"},
