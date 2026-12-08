@@ -27800,6 +27800,7 @@
   "WantedExt/Dynamics/WanderingFatouComponentProjectiveSpaceAMR119Problem0067Wanted": {"to": "Dynamics/complex-dynamics", "title": "Holomorphic dynamics on projective space"},
   "WantedExt/EarthScience/ContextPrecedenceGraphWanted": {"to": "EarthScience/geochronology-and-stratigraphy", "title": "Archaeological science and quantitative archaeology", "folder": "archaeological-science"},
   "WantedExt/GameTheory/BinaryAdditiveValuationsWanted": {"to": "GameTheory/social-choice", "title": "Fair division frontiers"},
+  "WantedExt/GameTheory/BlumMansourWanted": {"to": "GameTheory/noncooperative-games", "title": "No-regret dynamics"},
   "WantedExt/GameTheory/ChocolateBarNSPropertyWanted": {"to": "GameTheory/combinatorial-games", "title": "Chocolate bar games"},
   "WantedExt/GameTheory/DynamicPivotWanted": {"to": "GameTheory/mechanism-design", "title": "Online Mechanism Design"},
   "WantedExt/GameTheory/EuclidGameCalkinWilfWanted": {"to": "GameTheory/combinatorial-games", "title": "Game of Euclid"},
