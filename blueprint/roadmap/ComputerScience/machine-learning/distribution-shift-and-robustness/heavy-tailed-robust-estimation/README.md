@@ -6,6 +6,8 @@ Sub-Gaussian mean and covariance estimation under minimal moment assumptions: fa
 - [Failure of the empirical mean under finite variance](empirical-mean-heavy-tailed-lower-bound.md)
 - [Catoni's influence function and M-estimator](catoni-influence-function-and-m-estimator.md)
 - [Catoni's sub-Gaussian deviation bound for finite-variance distributions](catoni-m-estimator-deviation-bound.md)
+- [Block size](block-size.md)
+- [Block mean](block-mean.md)
 - [Univariate median-of-means estimator](univariate-median-of-means-estimator.md)
 - [Sub-Gaussian deviation bound for univariate median-of-means](univariate-median-of-means-sub-gaussian-bound.md)
 - [Worked capstone: empirical mean versus median-of-means under variance alone](worked-capstone-empirical-mean-vs-mom.md)
