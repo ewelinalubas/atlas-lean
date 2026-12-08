@@ -2462,6 +2462,7 @@
   "WantedExt/TheoryOfComputation/AlternatingQuantumFiniteAutomataWanted": {"to": "TheoryOfComputation/undecidable-problems", "title": "Extended finite automata"},
   "WantedExt/TheoryOfComputation/ApproximateRankWanted": {"to": "TheoryOfComputation/communication-complexity", "title": "Randomized and DAG-like Lifting"},
   "WantedExt/TheoryOfComputation/ArrayInsertionPSystemEmptinessWanted": {"to": "TheoryOfComputation/equivalence-of-models", "title": "P systems with array insertion"},
+  "WantedExt/TheoryOfComputation/BPPErrorReductionWanted": {"to": "TheoryOfComputation/pseudorandomness-and-one-way-functions", "title": "Expander Derandomization and Trevisan Extractors"},
   "WantedExt/TheoryOfComputation/BellantoniCookWanted": {"to": "TheoryOfComputation/complexity-classes", "title": "The classes P, NP and coNP"},
   "WantedExt/TheoryOfComputation/BinPackingApproximationWanted": {"to": "TheoryOfComputation/pcp-and-inapproximability", "title": "Approximation hardness of classical problems"},
   "WantedExt/TheoryOfComputation/BinaryGrammarTerminationWanted": {"to": "TheoryOfComputation/context-free-languages", "title": "Probabilistic context-free grammars"},

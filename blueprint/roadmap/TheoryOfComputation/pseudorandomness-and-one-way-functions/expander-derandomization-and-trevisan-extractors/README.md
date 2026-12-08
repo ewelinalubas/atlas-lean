@@ -14,3 +14,5 @@ Expander-driven derandomization and extractor constructions: Rozenman–Vadhan d
 - [Trevisan's list-decoding reconstruction theorem for extractors](trevisan-extractor-correctness.md)
 - [Radhakrishnan–Ta-Shma seed-length and entropy-loss lower bounds for extractors](radhakrishnan-ta-shma-extractor-lower-bounds.md)
 - [Guruswami–Umans–Vadhan optimal-seed extractor from unbalanced expanders](guruswami-umans-vadhan-unbalanced-expander-extractor.md)
+- [Expander Coin Walk](expander-coin-walk.md)
+- [Expander Walk Majority](expander-walk-majority.md)
