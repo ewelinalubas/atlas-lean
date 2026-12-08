@@ -2,6 +2,10 @@
 
 Convergence and landscape geometry for nonconvex objectives: the Polyak–Łojasiewicz condition, nonconvex SGD stationarity and PL rates, strict saddle geometry, measure-zero saddle avoidance by gradient descent, polynomial-time saddle escape by perturbed gradient descent, and local PL structure of overparameterized systems.
 
+- [Global Minimizers](global-minimizers.md)
+- [Global Polyak–Łojasiewicz (PL) condition](satisfies-polyak-lojasiewicz.md)
+- [Local `μ`-PL condition on `U`](satisfies-polyak-lojasiewicz-on.md)
+- [`μ`-quadratic growth (QG)](has-quadratic-growth.md)
 - [Polyak–Łojasiewicz and quadratic-growth conditions](polyak-lojasiewicz-condition.md)
 - [Nonconvex SGD stationarity rate for smooth objectives](nonconvex-sgd-stationarity-rate.md)
 - [Convergence of SGD under the Polyak–Łojasiewicz inequality](sgd-under-polyak-lojasiewicz.md)

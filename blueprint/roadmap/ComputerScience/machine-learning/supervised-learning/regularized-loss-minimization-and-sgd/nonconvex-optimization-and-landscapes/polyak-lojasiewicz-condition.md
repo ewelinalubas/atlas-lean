@@ -10,7 +10,7 @@ Let $f : \mathbb{R}^d \to \mathbb{R}$ be differentiable with nonempty global min
     \frac{1}{2} \|\nabla f(x)\|^2 \ge \mu \bigl(f(x) - f^*\bigr) \qquad \text{for all } x \in \mathbb{R}^d.
     $$
 
-2. **Local $\mu$-PL condition.** Given a subset $U \subseteq \mathbb{R}^d$ with $\inf_{x \in U} f(x) = f^*$, $f$ satisfies the $\mu$-PL inequality on $U$ if $\frac{1}{2}\|\nabla f(x)\|^2 \ge \mu (f(x) - f^*)$ for all $x \in U$.
+2. **Local $\mu$-PL condition.** Given a nonempty subset $U \subseteq \mathbb{R}^d$ with $\inf_{x \in U} f(x) = f^*$, $f$ satisfies the $\mu$-PL inequality on $U$ if $\frac{1}{2}\|\nabla f(x)\|^2 \ge \mu (f(x) - f^*)$ for all $x \in U$.
 
 3. **Quadratic growth (QG).** The function $f$ satisfies $\mu$-quadratic growth if
 
@@ -22,13 +22,8 @@ Let $f : \mathbb{R}^d \to \mathbb{R}$ be differentiable with nonempty global min
 
 Neither condition requires $f$ to be convex.
 
-## Depends on
-
-None.
-
-## Proof depends on
-
-None.
+- B. T. Polyak, *Gradient methods for the minimisation of functionals*, USSR Computational Mathematics and Mathematical Physics 3(4) (1963), 864–878, Section 2. <https://doi.org/10.1016/0041-5553(63)90382-3>
+- H. Karimi, J. Nutini, and M. Schmidt, *Linear convergence of gradient and proximal-gradient methods under the Polyak–Łojasiewicz condition*, ECML PKDD 2016, LNCS 9851, 795–811, Section 2 and Appendix A. <https://doi.org/10.1007/978-3-319-46128-1_50>
 
 ## Background
 
