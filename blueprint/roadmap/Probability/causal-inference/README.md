@@ -24,3 +24,4 @@ Identification and estimation of causal effects and of means with missing outcom
 - [Selection bias](selection-bias/README.md)
 - [Standardization: identification under conditional exchangeability](standardization-identification-under-conditional/README.md)
 - [Variance estimation and Wald intervals for AIPW](variance-estimation-and-wald-intervals-for-aipw/README.md)
+- [Heavy-tailed and max-linear causal discovery](heavy-tailed-and-max-linear-causal-discovery/README.md)

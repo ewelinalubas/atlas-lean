@@ -8,3 +8,4 @@ Infinitely divisible and stable distributions, convolution powers, the Lévy–K
 - [Truncated moments of regularly varying tails](truncated-moments-of-regularly-varying-tails/README.md)
 - [Lévy–Khintchin representation on the real line](levy-khintchin.md)
 - [Lévy processes, jump decompositions, and functional limit theorems](levy-processes-and-functional-limits/README.md)
+- [Multivariate regular variation and extremal graphical models](multivariate-regular-variation-extremal-graphs/README.md)
