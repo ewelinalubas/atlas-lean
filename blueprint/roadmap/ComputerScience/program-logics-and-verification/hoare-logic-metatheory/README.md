@@ -6,3 +6,5 @@ Weakest preconditions of guarded commands, incompleteness of Hoare logic for lan
 - [Incompleteness of Hoare logic for procedures](incompleteness-of-hoare-logic-for-procedures/README.md)
 - [Kleene algebra with tests and Hoare logic](kleene-algebra-with-tests-and-hoare-logic/README.md)
 - [Forward verification by strongest postconditions](forward-verification/README.md)
+- [Assignment relation `x := e`](assign-rel.md)
+- [Forward-assignment postcondition formula](assign-forward.md)
