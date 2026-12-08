@@ -28,14 +28,6 @@ Let $(S_t)_{t \in \mathbb{Z}}$ be a stationary stochastic process with values in
 
 Compare [strong lumpability](../../../Probability/markov-chains/finite-markov-chains/strong-lumpability-of-finite-markov-chains.md) for finite-state Markov coarse-grainings.
 
-## Depends on
-
-None.
-
-## Proof depends on
-
-None.
-
 ## Sources
 
 - C. R. Shalizi and J. P. Crutchfield, ["Computational mechanics: Pattern and prediction, structure and simplicity"](https://doi.org/10.1023/A:1010388907793), *Journal of Statistical Physics* 104 (2001), no. 3–4, 817–879, Definitions 5, 8, 9, and 12 and Lemma 5.
