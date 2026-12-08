@@ -21,14 +21,6 @@ Let $f : \mathbb{R}^d \to \mathbb{R}$ be twice continuously differentiable ($C^2
    - $\lambda_{\min}(\nabla^2 f(x)) \le -\gamma$, or
    - there exists a local minimizer $x^*$ with $\|x - x^*\|_2 \le \delta$ and $f$ is $\alpha$-strongly convex in the $2\delta$-neighborhood of $x^*$.
 
-## Depends on
-
-None.
-
-## Proof depends on
-
-None.
-
 ## Sources
 
 - R. Ge, F. Huang, C. Jin, and Y. Yuan, *Escaping from saddle points — online stochastic gradient for tensor decomposition*, Proceedings of the 28th Conference on Learning Theory (COLT 2015), PMLR 40, 797–842, Definition 5. <https://proceedings.mlr.press/v40/Ge15.html>
