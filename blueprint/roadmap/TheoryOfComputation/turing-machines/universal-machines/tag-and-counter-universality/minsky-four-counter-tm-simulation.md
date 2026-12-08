@@ -1,24 +1,26 @@
 # Simulation of single-tape Turing machines by three-counter and four-counter machines
 
-Every deterministic single-tape Turing machine over $\{0, 1\}$ is simulated step-by-step by a $3$-counter (and $4$-counter) Minsky register machine that stores the left and right tape halves as binary integers in two counters and uses the remaining counter(s) for doubling, halving, and parity tests.
+Every deterministic single-tape Turing machine over $\{0, 1\}$ is simulated step-by-step by a $3$-counter (and $4$-counter) Minsky register machine that stores the left and right tape halves as binary integers in two counters, with all remaining counters zero at simulation boundaries.
 
-Let $M$ be a deterministic single-tape Turing machine with finite state set $Q$ and binary tape alphabet $\{0, 1\}$ (with blank symbol $0$). A configuration $(q, L, b, R)$ where $q \in Q$, $b \in \{0, 1\}$ is the scanned symbol, $L = \sum_{i \ge 0} l_i 2^i \in \mathbb{N}$ encodes the finite non-blank tape strictly to the left of the head (least significant bit closest to the head), and $R = \sum_{j \ge 0} r_j 2^j \in \mathbb{N}$ encodes the tape strictly to the right is represented by the finite control state $(q, b)$ together with two integer counters holding $L$ and $R$.
+Let $M$ be a deterministic single-tape Turing machine with finite state set $Q$, a chosen initial state $q_0 \in Q$, and binary tape alphabet $\{0, 1\}$ (with blank symbol $0$). A configuration $(q, L, b, R)$ where $q \in Q$, $b \in \{0, 1\}$ is the scanned symbol, $L = \sum_{i \ge 0} l_i 2^i \in \mathbb{N}$ encodes the finite non-blank tape strictly to the left of the head (least significant bit closest to the head), and $R = \sum_{j \ge 0} r_j 2^j \in \mathbb{N}$ encodes the tape strictly to the right is represented by the finite control state $(q, b)$ together with two natural-number counters holding $L$ and $R$. The map from $(q,b)$ to its boundary program counter is injective and independent of $L$ and $R$. The counters are indexed $0,1,2$, with $L$ in counter $0$, $R$ in counter $1$, and counter $2$ zero at every simulation boundary.
 
-**Lemma (Minsky).** For every deterministic single-tape Turing machine $M$ over $\{0, 1\}$, there exists a $3$-counter machine (hence also a $4$-counter machine) with instructions $\mathrm{INC}(r)$ and conditional decrement-and-jump $\mathrm{JZDEC}(r, q)$ that simulates $M$ step-by-step:
+The Turing-machine convention separates writing from moving: each action either writes a bit or moves the head. A combined write-and-move transition is expressed as a write followed by a move through an intermediate state.
 
-- Writing symbol $b' \in \{0, 1\}$ and moving left updates $(L, R) \mapsto (\lfloor L/2 \rfloor, 2R + b')$ and reads the new scanned bit $L \bmod 2$;
-- Writing symbol $b' \in \{0, 1\}$ and moving right updates $(L, R) \mapsto (2L + b', \lfloor R/2 \rfloor)$ and reads the new scanned bit $R \bmod 2$.
+**Lemma (Minsky).** For every deterministic single-tape Turing machine $M$ over $\{0, 1\}$, there exists a $3$-counter machine with labelled successors and increment, saturating decrement, and jump-if-zero instructions; conditional decrement-and-jump is expressed using the separate zero test and decrement. There also exists a $4$-counter realization with fall-through increment and saturating decrement and jump-if-zero instructions, whose counter $3$ remains zero for control jumps. Each program is fixed for $M$ and simulates every configuration and input:
 
-Each multiply-by-$2$ and divide-by-$2$-with-remainder operation on counter $1$ or $2$ is implemented using counter $3$ as a temporary scratch register (decrementing the source counter by $2$ while incrementing counter $3$ by $1$, branching on the remainder $0$ or $1$, and transferring back).
+- Writing symbol $b' \in \{0, 1\}$ and then moving left updates $(L, R) \mapsto (\lfloor L/2 \rfloor, 2R + b')$ and reads the new scanned bit $L \bmod 2$;
+- Writing symbol $b' \in \{0, 1\}$ and then moving right updates $(L, R) \mapsto (2L + b', \lfloor R/2 \rfloor)$ and reads the new scanned bit $R \bmod 2$.
 
-**Proof.** Every doubling loop ($x \mapsto 2x$) repeatedly decrements $x$ while incrementing the scratch counter twice, then copies the scratch counter back to $x$. Every halving-with-parity loop repeatedly decrements $x$ twice while incrementing the scratch counter once; hitting zero after one decrement branches to the odd-bit state ($b_{\mathrm{new}} = 1$) and hitting zero before the first decrement branches to the even-bit state ($b_{\mathrm{new}} = 0$), after which the scratch counter is copied back into $x$. By induction on the step count of $M$, the $3$-counter machine tracks $(q, L, b, R)$ faithfully and halts on initial counters $(L_0, R_0, 0)$ if and only if $M$ halts on the corresponding input tape.
+Each Turing action takes a positive finite sequence of counter steps and reaches a boundary representing the successor configuration, with scratch zero and without premature halting. A boundary is halted exactly when the represented Turing configuration has no transition. From every represented configuration, the counter program eventually halts if and only if the Turing machine halts. In particular, on input word $l$, its initial boundary has control $(q_0,\operatorname{head}(l))$, left counter $0$, right counter encoding the tail of $l$, and all remaining counters zero; the head of the empty word is the blank bit $0$.
 
-## Depends on
+## Expansion
+
+Statement prerequisites:
 
 - [One step of a counter machine](../../../equivalence-of-models/counter-machines/counter-step.md)
 - [Halting of a single-tape machine](../../../computability/halting-problem-for-single-tape-turing-machines/tm0-halts-on.md)
 
-## Proof depends on
+Proof prerequisites:
 
 - [One step of a counter machine](../../../equivalence-of-models/counter-machines/counter-step.md)
 - [Single-tape decidable predicates are exactly the computable predicates](../../../equivalence-of-models/single-tape-machines-decide-the-recursive-predic/single-tape-decidable-iff-computable-pre.md)

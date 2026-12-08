@@ -55363,6 +55363,7 @@
 "Cslib.TheoryOfComputation.PolynomialCalculusCircuitLowerBounds.polynomialOperand": "db0467187ed895dd",
 "Cslib.TheoryOfComputation.PolynomialCalculusCircuitLowerBounds.productExponent": "8c7984fd11d3b0d1",
 "Cslib.TheoryOfComputation.PolynomialCalculusCircuitLowerBounds.variableMask": "ce88f49f43d07a7a",
+"Cslib.ThreeCounterSimulationWanted.threeCounterSimulation_wanted": "a3d748aeaff73b97",
 "Cslib.TimeMComplexity.ComputesInDeclaredPolyTime": "afc0ef24faf70d8f",
 "Cslib.TimeMComplexity.DecidesInDeclaredPolyTime": "4ef61ff67c839ab3",
 "Cslib.TimeMComplexity.DeclaredPolyManyOneRedVia": "d67a57f101036f6e",
