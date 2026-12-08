@@ -27214,6 +27214,7 @@
 "Cslib.Algorithms.Lean.Stack.push": "2fd21eb1eb64632e",
 "Cslib.Algorithms.Lean.Stack.top": "9385fcb0a4ff1504",
 "Cslib.Algorithms.Lean.Stack.top_eq": "44a03659aa73d8cf",
+"Cslib.Algorithms.Lean.StateConvolutionFixedSuffix.convolution_fixedUpdateSuffix": "556e4c5149058ccb",
 "Cslib.Algorithms.Lean.StringMatching.AhoCorasick.IsPatternPrefix": "5f61eb0d2a466e42",
 "Cslib.Algorithms.Lean.StringMatching.AhoCorasick.ReportsSpec": "a0c51dc182bfafb0",
 "Cslib.Algorithms.Lean.StringMatching.AhoCorasick.reportsSpec_iff_matchAt": "9ac417ddfc796796",
