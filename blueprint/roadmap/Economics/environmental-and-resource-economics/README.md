@@ -18,3 +18,7 @@ Mathematical models of natural resources and the environment: optimal extraction
 - [Renewable resource management](renewable-resource-management/README.md)
 - [Growth and natural resources](growth-and-resources/README.md)
 - [Bibliography: mathematical environmental and resource economics, 2001–2026](bibliography-2001-2026-environment.md)
+- [Consumption](consumption.md)
+- [Discounted Utility](discounted-utility.md)
+- [Welfare](welfare.md)
+- [Cumulant](cumulant.md)
