@@ -25722,6 +25722,7 @@
   "WantedExt/Biology/FitnessVarianceMutationSelectionBalanceWanted": {"to": "Biology/quantitative-genetics", "title": "Linear mixed models and BLUP"},
   "WantedExt/Biology/FixedEffectsMetaAnalysisWanted": {"to": "Biology/statistical-genetics/association-tests", "title": "Two-stage genome-wide association designs"},
   "WantedExt/Biology/FluctuatingCatalyticRateWanted": {"to": "Biology/systems-biology", "title": "Cell and tissue dynamics"},
+  "WantedExt/Biology/FluctuationDissipationChainWanted": {"to": "Biology/mathematical-neuroscience/spiking-neurons-coding-learning-and-control", "title": "Neurons, channels and neural coding"},
   "WantedExt/Biology/FluxCouplingWanted": {"to": "Biology/systems-biology/metabolic-networks", "title": "Flux coupling analysis"},
   "WantedExt/Biology/FluxLimitedChemotaxisHalftimeWanted": {"to": "Biology/pattern-formation", "title": "Chemotaxis, collective alignment and reaction-diffusion wavetrains", "folder": "chemotaxis-alignment-and-wavetrains"},
   "WantedExt/Biology/FoldedSingularitiesWanted": {"to": "Biology/physiology/electrophysiology", "title": "Cardiac membrane models", "folder": "membrane-models"},
