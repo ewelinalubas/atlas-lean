@@ -5,6 +5,8 @@ Stability and depth-asymptotic geometry of self-attention layers: the softmax Ja
 - [Softmax Jacobian](softmax-jacobian-and-lipschitz-constant.md)
 - [Dot-product self-attention is not globally Lipschitz](dot-product-self-attention-not-globally-lipschitz.md)
 - [Global Lipschitz upper bound for $\ell_2$ self-attention](l2-self-attention-lipschitz-upper-bound.md)
+- [One Infinity Functional](one-infinity-functional.md)
+- [Is Rank One Residual](is-rank-one-residual.md)
 - [Rank-one residual of token representations](attention-rank-one-residual-measure.md)
 - [Doubly exponential rank collapse in pure self-attention](doubly-exponential-rank-collapse-pure-attention.md)
 - [Skip connections and MLPs counteract pure-attention rank collapse](skip-connections-and-mlp-prevent-rank-collapse.md)
